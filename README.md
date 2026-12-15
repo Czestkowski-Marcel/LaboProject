@@ -64,6 +64,10 @@ Przestrzeń projektu w LaboChat.com:
 * [Wybrane technologie](medislot/docs/technologie.md)
 * [Prompty i decyzje v1](medislot/docs/prompty-v1.md)
 * [Plan i wyniki testów v1](medislot/docs/testy-v1.md)
+* * [Architektura MVC](docs/architektura-mvc.md)
+* [Przepływy funkcji](docs/przeplywy.md)
+* [Decyzja 001 — Rezerwacja w modelu](docs/decyzje/001-rezerwacja-w-modelu.md)
+* [Instrukcje dla agentów](AGENTS.md)
 
 ## Uruchomienie aplikacji lokalnie (v1)
 
