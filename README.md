@@ -91,5 +91,6 @@ python3 -m venv .venv
 Po uruchomieniu otwórz w przeglądarce adres: http://127.0.0.1:5000
 
 ruchomienie testu reguły modelu (F04)
+```
 .\.venv\Scripts\python.exe -m tests.test_rezerwacja
 
