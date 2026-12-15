@@ -81,7 +81,7 @@ py -3 -m venv .venv
 .\.venv\Scripts\python.exe init_db.py
 .\.venv\Scripts\python.exe -m flask --app app run
 
-Krok po kroku — macOS / Linux
+### Krok po kroku — macOS / Linux
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python init_db.py
